@@ -11,6 +11,6 @@ public class WelcomeController {
 
     @GetMapping
     public ResponseEntity<String> Welcome(){
-        return ResponseEntity.ok("Welcome to spring boot app ANURADHA PAREEK HELLO!!!!!!!!!!!!");
+        return ResponseEntity.ok("Welcome to spring boot app ANURADHA PAREEK");
     }
 }
